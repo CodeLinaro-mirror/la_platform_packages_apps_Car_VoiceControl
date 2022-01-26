@@ -35,6 +35,12 @@
     <string name="preference_voice" translatable="false">Preferred voice</string>
     <string name="preference_voice_summary" translatable="false">Select the type of voice you would like Mica to use</string>
 
+    <string name="debug_dialog_confirm">OK</string>
+    <string name="debug_dialog_cancel">Cancel</string>
+    <string name="debug_direct_send_preference">Enable text input for direct send</string>
+    <string name="summary_on_direct_send_preference">Text input enabled</string>
+    <string name="summary_off_direct_send_preference">Text input disabled</string>
+
     <!-- TTS -->
     <string name="speech_reply_nav_okay" translatable="false">Alright, starting navigation to \'%s\'.</string>
     <string name="speech_reply_nav_cancel_not_supported" translatable="false">Sorry but I couldn\'t stop the navigation.</string>
@@ -66,8 +72,7 @@
     <string name="speech_reply_missing_notif_access" translatable="false">In order to read your notifications you need to provide me access. When it is safe, please open the notifications panel and follow the instructions I left there for you.</string>
     <string name="speech_reply_error_reading_notif" translatable="false">Something went wrong trying to read your notifications.</string>
     <string name="speech_reply_cannot_be_replied" translatable="false">That message can not be replied.</string>
-    <string name="speech_reply_sending_reply" translatable="false">Okay, sending the reply to \'%s\'.</string>
-    <string name="speech_reply_group_reply_receiver" translatable="false">the group</string>
+    <string name="speech_reply_sending_reply" translatable="false">Okay, sending reply.</string>
     <string name="speech_reply_cancelled_order" translatable="false">Okay.</string>
     <string name="speech_reply_reply_question" translatable="false">Do you want to reply?.</string>
     <string name="speech_reply_reading_single_notif" translatable="false">Okay, here is the message: \'%1$s\' said \'%2$s\'.</string>
