@@ -18,6 +18,7 @@ package com.android.car;
 
 import android.bluetooth.BluetoothAdapter;
 import android.bluetooth.BluetoothDevice;
+import android.bluetooth.BluetoothManager;
 import android.content.Context;
 import android.telecom.PhoneAccountHandle;
 import android.telecom.TelecomManager;
@@ -43,7 +44,8 @@ public class TelecomUtils {
 
     public TelecomUtils(Context context) {
         mTelecomManager = context.getSystemService(TelecomManager.class);
-        mBluetoothAdapter = BluetoothAdapter.getDefaultAdapter();
+        BluetoothManager bluetoothManager = context.getSystemService(BluetoothManager.class);
+        mBluetoothAdapter = bluetoothManager != null ? bluetoothManager.getAdapter() : null;
     }
 
     /** Returns the list of hfp {@link BluetoothDevice}s for current callable phone accounts. */
